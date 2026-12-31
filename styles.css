@@ -785,3 +785,54 @@ footer {
         padding: 24px;
     }
 }
+/* =================================
+   POLISH PRONUNCIATION BUTTONS
+   ================================= */
+
+.poland-guide .phrase-list dt {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.polish-audio {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid #CBD5C6;
+    border-radius: 50%;
+    background: #F8F7F2;
+    color: #65745E;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.polish-audio:hover,
+.polish-audio.is-speaking {
+    background: #65745E;
+    color: #FFFFFF;
+    border-color: #65745E;
+}
+
+.polish-audio:focus-visible {
+    outline: 2px solid #65745E;
+    outline-offset: 3px;
+}
+
+.polish-audio svg {
+    width: 17px;
+    height: 17px;
+}
+
+.poland-audio-hint {
+    font-size: 13px;
+    color: #65745E;
+    text-align: center;
+    font-style: italic;
+    margin: 20px 0;
+}
