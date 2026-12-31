@@ -1,101 +1,178 @@
 
-/* General page styling */
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #fdcce1;
-    color: #222;
+/* =====================================
+   WEDDING WEBSITE - CLEAN & ELEGANT
+   ===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+    --background: #F8F7F2;
+    --sage: #DCE3D7;
+    --green: #65745E;
+    --dark: #343A32;
+    --white: #FFFFFF;
+    --border: #E7E5DC;
 }
 
-/* Top-left button */
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--background);
+    color: var(--dark);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* TOP LEFT BUTTON */
+
 .top-button {
     position: absolute;
-    top: 15px;
-    left: 20px;
-    background-color: #267f00;
+    top: 20px;
+    left: 25px;
+    background-color: var(--green);
     color: white;
-    padding: 10px 18px;
+    padding: 10px 20px;
     text-decoration: none;
-    border-radius: 5px;
-    font-size: 16px;
+    border-radius: 3px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease;
 }
 
 .top-button:hover {
-    background-color: #37b700;
+    background-color: var(--dark);
 }
 
-/* Centred title */
+/* HEADER */
+
 header {
     text-align: center;
-    padding: 25px 0;
-    background-color: #fdcce1;
+    padding: 45px 20px 35px;
+    background-color: var(--background);
 }
 
 header h1 {
     margin: 0;
-    font-size: 32px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: var(--dark);
 }
 
-/* Navigation bar */
+/* NAVIGATION BAR */
+
 nav {
-    background-color: #154700;
-    color: white;
+    background-color: var(--background);
+    color: var(--dark);
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15px 40px;
+    padding: 18px 25px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 }
 
-/* Navigation links */
+/* NAVIGATION LINKS */
+
 nav ul {
     list-style: none;
     display: flex;
-    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
     margin: 0;
     padding: 0;
 }
 
 nav a {
-    color: white;
+    color: var(--dark);
     text-decoration: none;
-    font-size: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
 }
 
-/* Hover effect */
 nav a:hover {
-    color: #80bfff;
+    color: var(--green);
 }
 
-/* Main content */
+/* MAIN CONTENT */
+
 main {
-    padding: 40px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 35px;
 }
 
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: var(--dark);
+}
+
+h2 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+/* PARAGRAPHS */
+
+p {
+    line-height: 1.8;
+}
+
+/* LINKS */
+
+a {
+    color: var(--green);
+}
+
+/* MAP SECTION */
 
 .map-section {
     width: 90%;
     max-width: 1000px;
-    margin: 40px auto;
+    margin: 45px auto;
     text-align: center;
 }
 
 .map-section h2 {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .map-section iframe {
     width: 100%;
     height: 450px;
     border: none;
-    border-radius: 12px;
+    border-radius: 5px;
     display: block;
 }
 
+/* RSVP PAGE */
+
 .rsvp-page {
     width: 100%;
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 20px 0;
-    box-sizing: border-box;
+    padding: 20px;
 }
 
 .rsvp-page iframe {
@@ -105,5 +182,88 @@ main {
     border: none;
     margin: 0;
     padding: 0;
-    overflow: hidden;
+}
+
+/* BUTTONS */
+
+button,
+input[type="submit"] {
+    background-color: var(--green);
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 3px;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: var(--dark);
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--sage);
+    color: var(--dark);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 65px 15px 25px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    nav {
+        padding: 16px 12px;
+    }
+
+    nav ul {
+        gap: 15px 20px;
+    }
+
+    nav a {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    main {
+        padding: 35px 20px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .map-section {
+        width: 95%;
+    }
+
+    .map-section iframe {
+        height: 350px;
+    }
+
+    .rsvp-page {
+        padding: 10px 0;
+    }
 }
