@@ -1723,3 +1723,76 @@ main > section:first-child {
         font-size: 16px;
     }
 }
+/* =================================
+   CONTACT LANGUAGES & AVAILABILITY
+   ================================= */
+
+/* Contact name spacing */
+
+.day-contact-card h3 {
+    margin-bottom: 10px;
+    flex: 1;
+}
+
+/* Languages spoken */
+
+.day-contact-language {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--day-green);
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+
+/* Availability indicators */
+
+.day-contact-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.day-contact-status span {
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+/* Before the wedding */
+
+.contact-unavailable {
+    background: #F1E7D8;
+    color: #8B7355;
+}
+
+/* Available on the wedding day */
+
+.contact-available {
+    background: #D4E3CE;
+    color: #45653D;
+}
+
+/* Mobile optimisation */
+
+@media (max-width: 700px) {
+
+    .day-contact-language {
+        font-size: 13px;
+    }
+
+    .day-contact-status {
+        font-size: 12px;
+        max-width: 280px;
+    }
+
+}
