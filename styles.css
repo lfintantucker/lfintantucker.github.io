@@ -1047,3 +1047,25 @@ footer {
     margin-left: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
+/* =================================
+   GLOBAL PAGE SPACING
+   ================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+main {
+    margin-top: 0;
+    padding-top: 20px;
+}
+
+main > section:first-child {
+    margin-top: 0;
+}
