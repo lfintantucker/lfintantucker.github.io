@@ -1575,3 +1575,151 @@ main > section:first-child {
         font-size: 28px;
     }
 }
+/* =================================
+   ON THE DAY - USEFUL CONTACTS
+   ================================= */
+
+.day-contact-intro {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 25px;
+    color: var(--day-dark);
+}
+
+
+/* Contact tile layout */
+
+.day-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* Individual contact cards */
+
+.day-contact-card {
+    background: var(--day-sage);
+    border: 1px solid var(--day-border);
+    border-radius: 16px;
+    padding: 28px 18px;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.day-contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(52, 58, 50, 0.08);
+}
+
+
+/* Circular icons */
+
+.day-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--day-cream);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+
+/* Wedding roles */
+
+.day-contact-role {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--day-green);
+    margin-bottom: 12px;
+}
+
+
+/* Contact names */
+
+.day-contact-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--day-dark);
+    margin: 0 0 20px;
+    flex: 1;
+}
+
+
+/* Decorative divider */
+
+.day-contact-divider {
+    width: 45px;
+    height: 1px;
+    background: #CBD5C6;
+    margin: 0 auto 20px;
+}
+
+
+/* Clickable telephone numbers */
+
+.day-contact-phone {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--day-green);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 8px 0;
+    transition: color 0.2s ease;
+}
+
+.day-contact-phone:hover {
+    color: var(--day-dark);
+    text-decoration: underline;
+}
+
+
+/* Closing note */
+
+.day-contact-note {
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--day-green);
+    line-height: 1.7;
+    margin: 25px auto 0;
+}
+
+
+/* Mobile optimisation */
+
+@media (max-width: 700px) {
+
+    .day-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .day-contact-card {
+        padding: 25px 20px;
+    }
+
+    .day-contact-card:hover {
+        transform: none;
+    }
+
+    .day-contact-card h3 {
+        font-size: 25px;
+    }
+
+    .day-contact-phone {
+        font-size: 16px;
+    }
+}
