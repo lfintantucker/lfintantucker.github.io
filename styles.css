@@ -786,6 +786,200 @@ footer {
     }
 }
 /* =================================
+   POLAND 101
+   ================================= */
+
+.poland-guide {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    color: #343A32;
+}
+
+/* Introduction */
+
+.poland-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.poland-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #65745E;
+}
+
+.poland-intro h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(36px, 6vw, 52px);
+    font-weight: 400;
+    color: #343A32;
+    margin: 15px 0 10px;
+}
+
+.poland-subtitle {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: 21px;
+    color: #65745E;
+}
+
+.poland-divider {
+    color: #65745E;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.poland-intro p {
+    line-height: 1.8;
+}
+
+/* Tile layout */
+
+.poland-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.poland-card {
+    background: #E8EDE5;
+    border: 1px solid #DCE3D7;
+    border-radius: 16px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: left;
+    transition: box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+.poland-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(52, 58, 50, 0.08);
+}
+
+.poland-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.poland-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #343A32;
+    margin: 0 0 8px;
+}
+
+.poland-card-subtitle {
+    font-size: 13px;
+    color: #65745E;
+    margin: 0 0 25px;
+    font-style: italic;
+}
+
+/* Polish phrases */
+
+.phrase-list {
+    margin: 0;
+}
+
+.phrase-list dt {
+    font-size: 16px;
+    font-weight: 600;
+    color: #343A32;
+    padding-top: 15px;
+    border-top: 1px solid #D1D9CD;
+}
+
+.phrase-list dd {
+    margin: 5px 0 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #454B42;
+}
+
+.phrase-list small {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    font-style: italic;
+    color: #65745E;
+}
+
+/* Fun fact */
+
+.poland-fun-fact {
+    background: #F8F7F2;
+    border-left: 3px solid #65745E;
+    border-radius: 0 10px 10px 0;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+.poland-fun-fact strong {
+    color: #65745E;
+    font-size: 14px;
+}
+
+.poland-fun-fact p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 8px 0 0;
+}
+
+/* Closing message */
+
+.poland-ending {
+    max-width: 600px;
+    margin: 40px auto 0;
+    text-align: center;
+}
+
+.poland-ending h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #65745E;
+    margin: 10px 0;
+}
+
+.poland-ending p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .poland-guide {
+        padding: 25px 15px;
+        margin: 30px auto;
+    }
+
+    .poland-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .poland-card {
+        padding: 24px;
+    }
+
+    .poland-card h3 {
+        font-size: 23px;
+    }
+
+    .poland-card:hover {
+        transform: none;
+    }
+}
+/* =================================
    POLISH PRONUNCIATION BUTTONS
    ================================= */
 
