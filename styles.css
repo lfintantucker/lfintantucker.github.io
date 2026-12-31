@@ -91,4 +91,20 @@ main {
     display: block;
 }
 
+/* Full-width centred RSVP form */
+.rsvp-page {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
 
+.rsvp-page iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 1453px;
+    border: none;
+    margin: 0 auto;
+}
