@@ -1796,3 +1796,58 @@ main > section:first-child {
     }
 
 }
+/* =================================
+   FOUR CONTACT TILE LAYOUT
+   ================================= */
+
+.day-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* Clickable email address */
+
+.day-contact-email {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--day-green);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    padding: 8px 0;
+    transition: color 0.2s ease;
+}
+
+.day-contact-email:hover {
+    color: var(--day-dark);
+    text-decoration: underline;
+}
+
+
+/* Keep availability indicators aligned */
+
+.day-contact-status {
+    margin-top: auto;
+}
+
+.day-contact-phone,
+.day-contact-email {
+    margin-bottom: 15px;
+}
+
+
+/* Mobile optimisation */
+
+@media (max-width: 700px) {
+
+    .day-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .day-contact-email {
+        font-size: 14px;
+    }
+}
