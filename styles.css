@@ -1030,3 +1030,20 @@ footer {
     font-style: italic;
     margin: 20px 0;
 }
+/* Polish flag */
+
+.polish-flag {
+    display: inline-block;
+    width: 0.9em;
+    aspect-ratio: 8 / 5;
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF 50%,
+        #DC143C 50%
+    );
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
