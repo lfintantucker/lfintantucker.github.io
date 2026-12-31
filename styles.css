@@ -267,3 +267,440 @@ footer {
         padding: 10px 0;
     }
 }
+
+/* ==========================================
+   OUR WEDDING PAGE - GUEST INFORMATION GUIDE
+   ========================================== */
+
+.wedding-guide {
+    --guide-cream: #F8F7F2;
+    --guide-sage: #E8EDE5;
+    --guide-green: #65745E;
+    --guide-dark: #343A32;
+    --guide-muted: #77796F;
+    --guide-border: #E5E3DA;
+
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px 70px;
+}
+
+/* INTRODUCTION */
+
+.guide-intro {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 65px 20px 75px;
+    text-align: center;
+}
+
+.guide-eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--guide-green);
+    margin-bottom: 15px;
+}
+
+.guide-intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 60px);
+    font-weight: 400;
+    margin: 0;
+    color: var(--guide-dark);
+}
+
+.guide-intro p {
+    max-width: 580px;
+    margin: 15px auto 0;
+    color: var(--guide-muted);
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.guide-divider {
+    color: #9BA891;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* GENERAL SECTIONS */
+
+.guide-section {
+    margin: 0 0 75px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.section-heading > span {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #A2AE98;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 400;
+    margin: 0;
+    text-align: left;
+}
+
+.section-heading p {
+    margin: 2px 0 0;
+    color: var(--guide-muted);
+    font-size: 14px;
+}
+
+/* CEREMONY CARD */
+
+.venue-card {
+    background: var(--guide-sage);
+    border-radius: 5px;
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.venue-content h3,
+.reception-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin: 5px 0 12px;
+}
+
+.venue-address {
+    color: var(--guide-muted);
+    line-height: 1.8;
+}
+
+.time-detail {
+    display: flex;
+    flex-direction: column;
+    margin: 28px 0;
+}
+
+.time-detail span {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: var(--guide-green);
+}
+
+.time-detail small {
+    color: var(--guide-muted);
+    letter-spacing: 1px;
+}
+
+/* RECEPTION CARD */
+
+.reception-card {
+    background: #EEEAE0;
+    border-radius: 5px;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.polish-name {
+    color: var(--guide-green);
+    font-style: italic;
+    margin-top: -8px;
+}
+
+.reception-content > p {
+    line-height: 1.8;
+    color: var(--guide-muted);
+}
+
+.reception-description {
+    max-width: 550px;
+    margin: 25px auto !important;
+}
+
+/* BUTTONS AND LINKS */
+
+.guide-button {
+    display: inline-block;
+    background: var(--guide-green);
+    color: white !important;
+    text-decoration: none;
+    padding: 14px 27px;
+    margin: 10px 5px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+.guide-button:hover {
+    background: var(--guide-dark);
+    transform: translateY(-2px);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--guide-green);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 12px 5px;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* TRAVEL INFORMATION */
+
+.travel-note {
+    background: #F0EFE8;
+    padding: 28px 30px;
+    border-radius: 4px;
+    margin-bottom: 22px;
+}
+
+.travel-note h3,
+.travel-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0 0 12px;
+}
+
+.travel-note p,
+.travel-card p {
+    color: var(--guide-muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.travel-card {
+    background: white;
+    border: 1px solid var(--guide-border);
+    border-radius: 4px;
+    padding: 27px 22px;
+    transition: transform 0.25s ease;
+}
+
+.travel-card:hover {
+    transform: translateY(-4px);
+}
+
+.travel-icon {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.transport-highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background: var(--guide-sage);
+    margin-top: 22px;
+    padding: 23px;
+    border-radius: 4px;
+}
+
+.transport-highlight > span {
+    color: var(--guide-green);
+    font-size: 25px;
+}
+
+.transport-highlight p {
+    margin: 0;
+    color: var(--guide-muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.transport-highlight strong {
+    color: var(--guide-dark);
+}
+
+/* ACCOMMODATION */
+
+.accommodation-intro {
+    max-width: 700px;
+    color: var(--guide-muted);
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hotel-category {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin: 35px 0 18px;
+}
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.hotel-card {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--guide-border);
+    border-radius: 4px;
+    transition: box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.hotel-card:hover {
+    box-shadow: 0 8px 25px rgba(52, 58, 50, 0.07);
+    transform: translateY(-3px);
+}
+
+.hotel-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #A2AE98;
+    flex-shrink: 0;
+}
+
+.hotel-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.hotel-distance {
+    display: inline-block;
+    background: var(--guide-sage);
+    color: var(--guide-green);
+    padding: 6px 9px;
+    border-radius: 2px;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.hotel-info p {
+    color: var(--guide-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 14px 0;
+}
+
+.hotel-info a {
+    display: inline-block;
+    color: var(--guide-green);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.hotel-info a:hover {
+    text-decoration: underline;
+}
+
+.hotel-footnote {
+    color: var(--guide-muted);
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+/* CLOSING SECTION */
+
+.guide-ending {
+    text-align: center;
+    background: var(--guide-sage);
+    padding: 55px 25px;
+    border-radius: 4px;
+}
+
+.guide-ending h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.guide-ending p {
+    max-width: 550px;
+    color: var(--guide-muted);
+    line-height: 1.8;
+    margin: 15px auto 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .wedding-guide {
+        padding: 0 17px 45px;
+    }
+
+    .guide-intro {
+        padding: 45px 10px 55px;
+    }
+
+    .section-heading {
+        gap: 15px;
+    }
+
+    .section-heading > span {
+        font-size: 27px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .guide-section {
+        margin-bottom: 55px;
+    }
+
+    .venue-card,
+    .reception-card {
+        padding: 40px 20px;
+    }
+
+    .venue-content h3,
+    .reception-content h3 {
+        font-size: 29px;
+    }
+
+    .travel-grid,
+    .hotel-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-card {
+        padding: 23px;
+    }
+
+    .hotel-card {
+        padding: 20px;
+    }
+
+    .guide-ending {
+        padding: 40px 20px;
+    }
+
+    .guide-ending h2 {
+        font-size: 28px;
+    }
+}
+
